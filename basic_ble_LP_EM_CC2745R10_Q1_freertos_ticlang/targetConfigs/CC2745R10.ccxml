@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<configurations XML_version="1.2" id="configurations_0">
+    <configuration XML_version="1.2" id="configuration_0">
+        <instance XML_version="1.2" desc="SEGGER J-Link Emulator" href="connections/segger_j-link_connection.xml" id="SEGGER J-Link Emulator" xml="segger_j-link_connection.xml" xmlpath="connections"/>
+        <connection XML_version="1.2" id="SEGGER J-Link Emulator">
+            <instance XML_version="1.2" href="drivers/jlinkcs_dap.xml" id="drivers" xml="jlinkcs_dap.xml" xmlpath="drivers"/>
+            <instance XML_version="1.2" href="drivers/jlinkcortexm33.xml" id="drivers" xml="jlinkcortexm33.xml" xmlpath="drivers"/>
+            <instance XML_version="1.2" href="drivers/jlinksec_ap.xml" id="drivers" xml="jlinksec_ap.xml" xmlpath="drivers"/>
+            <platform XML_version="1.2" id="platform_0">
+                <instance XML_version="1.2" desc="CC2745R10" href="devices/cc2745r10.xml" id="CC2745R10" xml="cc2745r10.xml" xmlpath="devices"/>
+                <device XML_version="1.2" id="CC2745R10" partnum="CC2745R10" HW_revision="1" description="CC2745R10 Automotive qualified SimpleLink(TM) Bluetooth(R) Low Energy Wireless MCU">
+                    <router XML_version="1.2" id="CS_DAP_0" HW_revision="1.0" isa="CS_DAP" description="CS_DAP Router">
+                        <subpath id="subpath_0">
+                            <cpu XML_version="1.2" id="Cortex_M33_0" HW_revision="1.0" isa="Cortex_M33" description="Cortex_M33 CPU">
+                                <property id="Target Interface Type" Type="choicelist" Value="0"/>
+                                <property id="GEL File" Type="filepathfield" Value="../../emulation/gel/CortexM3_util.gel"/>
+                                <property id="JTAG Frequency (Hz)" Type="stringfield" Value="4000000"/>
+                            </cpu>
+                        </subpath>
+                    </router>
+                </device>
+            </platform>
+        </connection>
+    </configuration>
+</configurations>
